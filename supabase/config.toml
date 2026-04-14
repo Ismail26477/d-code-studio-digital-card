@@ -1,0 +1,7 @@
+project_id = "snkorbeybxlibdnwmgps"
+
+[functions.mongodb-proxy]
+verify_jwt = false
+
+[functions.scan-card]
+verify_jwt = false
